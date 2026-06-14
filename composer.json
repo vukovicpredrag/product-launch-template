@@ -1,0 +1,44 @@
+{
+    "name": "vukovicpredrag/product-launch-template",
+    "description": "Product launch flow: teaser, announcement and a click-aware scoring + tagging + segment branch",
+    "type": "mautic-resource",
+    "license": "GPL-3.0-or-later",
+    "keywords": [
+        "product-launch",
+        "announcement",
+        "engagement",
+        "scoring",
+        "email"
+    ],
+    "authors": [
+        {
+            "name": "Predrag Vukovic"
+        }
+    ],
+    "require": {
+        "mautic/core-lib": "^5.0 || ^6.0 || ^7.0"
+    },
+    "extra": {
+        "display_name": "Product Launch Announcement",
+        "detailed_description": "Launch with momentum and a built-in shortlist of your hottest leads. This campaign builds anticipation with a teaser, delivers the announcement on launch day, then reads the room: contacts who click through are scored, tagged and grouped for immediate follow-up, while everyone else gets one more nudge.\n\n## What's included\n\n- 3 mobile-responsive emails: a teaser, the launch announcement, and a last-chance follow-up.\n- Two segments: a score-based **Engaged Subscribers** source (lead score 20+) and a **Launch Interested** segment that fills automatically from clicks.\n- A campaign that combines point scoring, tagging and segment membership on the engaged branch.\n\n## How the campaign flows\n\n1. Contacts in **Engaged Subscribers** (lead score 20 or more) receive the **teaser** email to build anticipation.\n2. Three days later they get the **launch announcement**.\n3. Contacts who click through earn **25 interest points**, get a **launch-interested** tag and are added to the **Launch Interested** segment for sales/marketing follow-up.\n4. Contacts who don't click get a **last-chance** email four days later.\n\n## Customize before you publish\n\n- Replace the teaser, announcement and last-chance copy with your launch messaging.\n- Point all links at your launch/landing page.\n- Tune the **Engaged Subscribers** score threshold to match your scoring model.\n- Use the **Launch Interested** segment to trigger sales outreach or a deeper nurture campaign.\n\n## Best for\n\nSaaS and technology teams launching a product or feature who want launch-day engagement and an automatic shortlist of their most interested contacts.\n\nImported emails, segments, forms and assets arrive unpublished so you can review and brand everything safely before going live. Contact email addresses are stripped on import (GDPR-safe) and the campaign is deduplicated by UUID.",
+        "expected_outcomes": "Drive launch-day engagement and surface your most interested contacts automatically.\n\n- Build anticipation and announce to your most engaged audience first.\n- Automatically score, tag and group everyone who shows launch interest.\n- Hand sales a ready-made shortlist instead of digging through click reports.",
+        "industry": [
+            "SaaS",
+            "Technology"
+        ],
+        "mautic": {
+            "headline": "Launch with momentum and auto-build a hot-lead list",
+            "works-with": [
+                "^5.0",
+                "^6.0",
+                "^7.0"
+            ],
+            "languages": [
+                "en"
+            ],
+            "price": {
+                "amount": 0
+            }
+        }
+    }
+}

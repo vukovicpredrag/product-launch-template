@@ -1,0 +1,762 @@
+[
+    {
+        "campaign": [
+            {
+                "id": 1,
+                "name": "Product Launch Announcement",
+                "description": "<p>Builds momentum for a launch: a teaser, the launch announcement, then a click-aware reward path that scores interested contacts, tags them and adds them to a Launch Interested segment, plus a last-chance email for everyone else.</p>",
+                "is_published": false,
+                "canvas_settings": {
+                    "nodes": [
+                        {
+                            "id": 1,
+                            "positionX": "300",
+                            "positionY": "150"
+                        },
+                        {
+                            "id": 2,
+                            "positionX": "300",
+                            "positionY": "290"
+                        },
+                        {
+                            "id": 3,
+                            "positionX": "300",
+                            "positionY": "430"
+                        },
+                        {
+                            "id": 4,
+                            "positionX": "150",
+                            "positionY": "570"
+                        },
+                        {
+                            "id": 5,
+                            "positionX": "150",
+                            "positionY": "710"
+                        },
+                        {
+                            "id": 6,
+                            "positionX": "150",
+                            "positionY": "850"
+                        },
+                        {
+                            "id": 7,
+                            "positionX": "470",
+                            "positionY": "570"
+                        },
+                        {
+                            "id": "lists",
+                            "positionX": "300",
+                            "positionY": "39"
+                        }
+                    ],
+                    "connections": [
+                        {
+                            "sourceId": "lists",
+                            "targetId": 1,
+                            "anchors": {
+                                "source": "leadsource",
+                                "target": "top"
+                            }
+                        },
+                        {
+                            "sourceId": 1,
+                            "targetId": 2,
+                            "anchors": {
+                                "source": "bottom",
+                                "target": "top"
+                            }
+                        },
+                        {
+                            "sourceId": 2,
+                            "targetId": 3,
+                            "anchors": {
+                                "source": "bottom",
+                                "target": "top"
+                            }
+                        },
+                        {
+                            "sourceId": 3,
+                            "targetId": 4,
+                            "anchors": {
+                                "source": "yes",
+                                "target": "top"
+                            }
+                        },
+                        {
+                            "sourceId": 4,
+                            "targetId": 5,
+                            "anchors": {
+                                "source": "bottom",
+                                "target": "top"
+                            }
+                        },
+                        {
+                            "sourceId": 5,
+                            "targetId": 6,
+                            "anchors": {
+                                "source": "bottom",
+                                "target": "top"
+                            }
+                        },
+                        {
+                            "sourceId": 3,
+                            "targetId": 7,
+                            "anchors": {
+                                "source": "no",
+                                "target": "top"
+                            }
+                        }
+                    ]
+                },
+                "uuid": "fa1c8e2d-3b4a-4c5d-8e6f-0a1b2c3d4e5f"
+            }
+        ],
+        "campaign_event": [
+            {
+                "id": 1,
+                "campaign_id": 1,
+                "name": "Send launch teaser",
+                "description": "",
+                "type": "email.send",
+                "event_type": "action",
+                "event_order": 1,
+                "properties": {
+                    "id": 1,
+                    "name": "Send launch teaser",
+                    "description": "",
+                    "type": "email.send",
+                    "eventType": "action",
+                    "order": 1,
+                    "properties": {
+                        "email": 1,
+                        "email_type": "marketing",
+                        "priority": "2",
+                        "attempts": "3"
+                    },
+                    "triggerDate": null,
+                    "triggerInterval": "1",
+                    "triggerIntervalUnit": "d",
+                    "triggerHour": "",
+                    "triggerRestrictedStartHour": "",
+                    "triggerRestrictedStopHour": "",
+                    "triggerRestrictedDaysOfWeek": [],
+                    "triggerWindow": "0",
+                    "triggerMode": "immediate",
+                    "decisionPath": null,
+                    "channel": "email",
+                    "channelId": 1,
+                    "uuid": "40000001-aaaa-4bbb-8ccc-000000000001",
+                    "anchor": "leadsource",
+                    "anchorEventType": "source",
+                    "canvasSettings": {
+                        "droppedX": "300",
+                        "droppedY": "150"
+                    },
+                    "email": 1,
+                    "email_type": "marketing",
+                    "priority": "2",
+                    "attempts": "3"
+                },
+                "trigger_interval": 0,
+                "trigger_interval_unit": null,
+                "trigger_mode": "immediate",
+                "trigger_date": null,
+                "trigger_hour": null,
+                "triggerRestrictedStartHour": null,
+                "triggerRestrictedStopHour": null,
+                "triggerRestrictedDaysOfWeek": [],
+                "triggerWindow": null,
+                "decisionPath": "",
+                "channel": "email",
+                "channel_id": 1,
+                "parent_id": null,
+                "uuid": "40000001-aaaa-4bbb-8ccc-000000000001"
+            },
+            {
+                "id": 2,
+                "campaign_id": 1,
+                "name": "Send launch announcement after 3 days",
+                "description": "",
+                "type": "email.send",
+                "event_type": "action",
+                "event_order": 2,
+                "properties": {
+                    "id": 2,
+                    "name": "Send launch announcement after 3 days",
+                    "description": "",
+                    "type": "email.send",
+                    "eventType": "action",
+                    "order": 2,
+                    "properties": {
+                        "email": 2,
+                        "email_type": "marketing",
+                        "priority": "2",
+                        "attempts": "3"
+                    },
+                    "triggerDate": null,
+                    "triggerInterval": "3",
+                    "triggerIntervalUnit": "d",
+                    "triggerHour": "",
+                    "triggerRestrictedStartHour": "",
+                    "triggerRestrictedStopHour": "",
+                    "triggerRestrictedDaysOfWeek": [],
+                    "triggerWindow": "0",
+                    "triggerMode": "interval",
+                    "decisionPath": null,
+                    "channel": "email",
+                    "channelId": 2,
+                    "uuid": "40000002-aaaa-4bbb-8ccc-000000000002",
+                    "anchor": "bottom",
+                    "anchorEventType": "action",
+                    "canvasSettings": {
+                        "droppedX": "300",
+                        "droppedY": "290"
+                    },
+                    "email": 2,
+                    "email_type": "marketing",
+                    "priority": "2",
+                    "attempts": "3"
+                },
+                "trigger_interval": 3,
+                "trigger_interval_unit": "d",
+                "trigger_mode": "interval",
+                "trigger_date": null,
+                "trigger_hour": null,
+                "triggerRestrictedStartHour": null,
+                "triggerRestrictedStopHour": null,
+                "triggerRestrictedDaysOfWeek": [],
+                "triggerWindow": null,
+                "decisionPath": "",
+                "channel": "email",
+                "channel_id": 2,
+                "parent_id": 1,
+                "uuid": "40000002-aaaa-4bbb-8ccc-000000000002"
+            },
+            {
+                "id": 3,
+                "campaign_id": 1,
+                "name": "Clicks through to the launch",
+                "description": "",
+                "type": "email.click",
+                "event_type": "decision",
+                "event_order": 3,
+                "properties": {
+                    "id": 3,
+                    "name": "Clicks through to the launch",
+                    "description": "",
+                    "type": "email.click",
+                    "eventType": "decision",
+                    "order": 3,
+                    "properties": {
+                        "email": 2,
+                        "links": []
+                    },
+                    "triggerDate": null,
+                    "triggerInterval": "1",
+                    "triggerIntervalUnit": "d",
+                    "triggerHour": "",
+                    "triggerRestrictedStartHour": "",
+                    "triggerRestrictedStopHour": "",
+                    "triggerRestrictedDaysOfWeek": [],
+                    "triggerWindow": "0",
+                    "triggerMode": "",
+                    "decisionPath": null,
+                    "channel": "email",
+                    "channelId": 2,
+                    "uuid": "40000003-aaaa-4bbb-8ccc-000000000003",
+                    "anchor": "bottom",
+                    "anchorEventType": "action",
+                    "canvasSettings": {
+                        "droppedX": "300",
+                        "droppedY": "430"
+                    },
+                    "email": 2,
+                    "links": []
+                },
+                "trigger_interval": 0,
+                "trigger_interval_unit": null,
+                "trigger_mode": "",
+                "trigger_date": null,
+                "trigger_hour": null,
+                "triggerRestrictedStartHour": null,
+                "triggerRestrictedStopHour": null,
+                "triggerRestrictedDaysOfWeek": [],
+                "triggerWindow": null,
+                "decisionPath": "",
+                "channel": "email",
+                "channel_id": 2,
+                "parent_id": 2,
+                "uuid": "40000003-aaaa-4bbb-8ccc-000000000003"
+            },
+            {
+                "id": 4,
+                "campaign_id": 1,
+                "name": "Add 25 interest points",
+                "description": "",
+                "type": "lead.changepoints",
+                "event_type": "action",
+                "event_order": 4,
+                "properties": {
+                    "id": 4,
+                    "name": "Add 25 interest points",
+                    "description": "",
+                    "type": "lead.changepoints",
+                    "eventType": "action",
+                    "order": 4,
+                    "properties": {
+                        "points": "25",
+                        "group": ""
+                    },
+                    "triggerDate": null,
+                    "triggerInterval": "1",
+                    "triggerIntervalUnit": "d",
+                    "triggerHour": "",
+                    "triggerRestrictedStartHour": "",
+                    "triggerRestrictedStopHour": "",
+                    "triggerRestrictedDaysOfWeek": [],
+                    "triggerWindow": "0",
+                    "triggerMode": "immediate",
+                    "decisionPath": "yes",
+                    "channel": "",
+                    "channelId": 0,
+                    "uuid": "40000004-aaaa-4bbb-8ccc-000000000004",
+                    "anchor": "yes",
+                    "anchorEventType": "decision",
+                    "canvasSettings": {
+                        "droppedX": "150",
+                        "droppedY": "570"
+                    },
+                    "points": "25",
+                    "group": ""
+                },
+                "trigger_interval": 0,
+                "trigger_interval_unit": null,
+                "trigger_mode": "immediate",
+                "trigger_date": null,
+                "trigger_hour": null,
+                "triggerRestrictedStartHour": null,
+                "triggerRestrictedStopHour": null,
+                "triggerRestrictedDaysOfWeek": [],
+                "triggerWindow": null,
+                "decisionPath": "yes",
+                "channel": "",
+                "channel_id": 0,
+                "parent_id": 3,
+                "uuid": "40000004-aaaa-4bbb-8ccc-000000000004"
+            },
+            {
+                "id": 5,
+                "campaign_id": 1,
+                "name": "Tag as launch-interested",
+                "description": "",
+                "type": "lead.changetags",
+                "event_type": "action",
+                "event_order": 5,
+                "properties": {
+                    "id": 5,
+                    "name": "Tag as launch-interested",
+                    "description": "",
+                    "type": "lead.changetags",
+                    "eventType": "action",
+                    "order": 5,
+                    "properties": {
+                        "add_tags": [
+                            "launch-interested"
+                        ],
+                        "remove_tags": []
+                    },
+                    "triggerDate": null,
+                    "triggerInterval": "1",
+                    "triggerIntervalUnit": "d",
+                    "triggerHour": "",
+                    "triggerRestrictedStartHour": "",
+                    "triggerRestrictedStopHour": "",
+                    "triggerRestrictedDaysOfWeek": [],
+                    "triggerWindow": "0",
+                    "triggerMode": "immediate",
+                    "decisionPath": null,
+                    "channel": "",
+                    "channelId": 0,
+                    "uuid": "40000005-aaaa-4bbb-8ccc-000000000005",
+                    "anchor": "bottom",
+                    "anchorEventType": "action",
+                    "canvasSettings": {
+                        "droppedX": "150",
+                        "droppedY": "710"
+                    },
+                    "add_tags": [
+                        "launch-interested"
+                    ],
+                    "remove_tags": []
+                },
+                "trigger_interval": 0,
+                "trigger_interval_unit": null,
+                "trigger_mode": "immediate",
+                "trigger_date": null,
+                "trigger_hour": null,
+                "triggerRestrictedStartHour": null,
+                "triggerRestrictedStopHour": null,
+                "triggerRestrictedDaysOfWeek": [],
+                "triggerWindow": null,
+                "decisionPath": "",
+                "channel": "",
+                "channel_id": 0,
+                "parent_id": 4,
+                "uuid": "40000005-aaaa-4bbb-8ccc-000000000005"
+            },
+            {
+                "id": 6,
+                "campaign_id": 1,
+                "name": "Add to Launch Interested segment",
+                "description": "",
+                "type": "lead.changelist",
+                "event_type": "action",
+                "event_order": 6,
+                "properties": {
+                    "id": 6,
+                    "name": "Add to Launch Interested segment",
+                    "description": "",
+                    "type": "lead.changelist",
+                    "eventType": "action",
+                    "order": 6,
+                    "properties": {
+                        "addToLists": [
+                            2
+                        ],
+                        "removeFromLists": []
+                    },
+                    "triggerDate": null,
+                    "triggerInterval": "1",
+                    "triggerIntervalUnit": "d",
+                    "triggerHour": "",
+                    "triggerRestrictedStartHour": "",
+                    "triggerRestrictedStopHour": "",
+                    "triggerRestrictedDaysOfWeek": [],
+                    "triggerWindow": "0",
+                    "triggerMode": "immediate",
+                    "decisionPath": null,
+                    "channel": "",
+                    "channelId": 0,
+                    "uuid": "40000006-aaaa-4bbb-8ccc-000000000006",
+                    "anchor": "bottom",
+                    "anchorEventType": "action",
+                    "canvasSettings": {
+                        "droppedX": "150",
+                        "droppedY": "850"
+                    },
+                    "addToLists": [
+                        2
+                    ],
+                    "removeFromLists": []
+                },
+                "trigger_interval": 0,
+                "trigger_interval_unit": null,
+                "trigger_mode": "immediate",
+                "trigger_date": null,
+                "trigger_hour": null,
+                "triggerRestrictedStartHour": null,
+                "triggerRestrictedStopHour": null,
+                "triggerRestrictedDaysOfWeek": [],
+                "triggerWindow": null,
+                "decisionPath": "",
+                "channel": "",
+                "channel_id": 0,
+                "parent_id": 5,
+                "uuid": "40000006-aaaa-4bbb-8ccc-000000000006"
+            },
+            {
+                "id": 7,
+                "campaign_id": 1,
+                "name": "Send last-chance email after 4 days",
+                "description": "",
+                "type": "email.send",
+                "event_type": "action",
+                "event_order": 4,
+                "properties": {
+                    "id": 7,
+                    "name": "Send last-chance email after 4 days",
+                    "description": "",
+                    "type": "email.send",
+                    "eventType": "action",
+                    "order": 4,
+                    "properties": {
+                        "email": 3,
+                        "email_type": "marketing",
+                        "priority": "2",
+                        "attempts": "3"
+                    },
+                    "triggerDate": null,
+                    "triggerInterval": "4",
+                    "triggerIntervalUnit": "d",
+                    "triggerHour": "",
+                    "triggerRestrictedStartHour": "",
+                    "triggerRestrictedStopHour": "",
+                    "triggerRestrictedDaysOfWeek": [],
+                    "triggerWindow": "0",
+                    "triggerMode": "interval",
+                    "decisionPath": "no",
+                    "channel": "email",
+                    "channelId": 3,
+                    "uuid": "40000007-aaaa-4bbb-8ccc-000000000007",
+                    "anchor": "no",
+                    "anchorEventType": "decision",
+                    "canvasSettings": {
+                        "droppedX": "470",
+                        "droppedY": "570"
+                    },
+                    "email": 3,
+                    "email_type": "marketing",
+                    "priority": "2",
+                    "attempts": "3"
+                },
+                "trigger_interval": 4,
+                "trigger_interval_unit": "d",
+                "trigger_mode": "interval",
+                "trigger_date": null,
+                "trigger_hour": null,
+                "triggerRestrictedStartHour": null,
+                "triggerRestrictedStopHour": null,
+                "triggerRestrictedDaysOfWeek": [],
+                "triggerWindow": null,
+                "decisionPath": "no",
+                "channel": "email",
+                "channel_id": 3,
+                "parent_id": 3,
+                "uuid": "40000007-aaaa-4bbb-8ccc-000000000007"
+            }
+        ],
+        "email": [
+            {
+                "id": 1,
+                "translation_parent_id": null,
+                "variant_parent_id": null,
+                "unsubscribeform_id": null,
+                "preference_center_id": null,
+                "is_published": true,
+                "name": "Launch Teaser",
+                "description": null,
+                "subject": "Something new is on the way",
+                "preheader_text": "A little hint of what's coming",
+                "from_name": null,
+                "use_owner_as_mailer": false,
+                "template": "blank",
+                "content": [],
+                "utm_tags": {
+                    "utmSource": "mautic",
+                    "utmMedium": "email",
+                    "utmCampaign": "product-launch",
+                    "utmContent": null
+                },
+                "plain_text": "We've been working on something new and it's almost ready. Stay tuned.",
+                "custom_html": "<!doctype html>\n<html lang=\"en\" dir=\"auto\" xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\">\n<head><title></title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style type=\"text/css\">#outlook a{padding:0;}body{margin:0;padding:0;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;}table,td{border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;}img{border:0;height:auto;line-height:100%;outline:none;text-decoration:none;-ms-interpolation-mode:bicubic;}p{display:block;margin:13px 0;}</style><!--[if mso]><noscript><xml><o:OfficeDocumentSettings><o:AllowPNG/><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml></noscript><![endif]--><link href=\"https://fonts.googleapis.com/css?family=Open+Sans:300,400,500,700\" rel=\"stylesheet\" type=\"text/css\"><link href=\"https://fonts.googleapis.com/css?family=Ubuntu:300,400,500,700\" rel=\"stylesheet\" type=\"text/css\"><style type=\"text/css\">@media only screen and (min-width:480px){.mj-column-px-550{width:550px!important;max-width:550px;}}</style></head>\n<body style=\"word-spacing:normal;\"><div style=\"background:#f2f4f6;\" lang=\"en\" dir=\"auto\"><div style=\"background:#ffffff;background-color:#ffffff;margin:0px auto;max-width:600px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:#ffffff;background-color:#ffffff;width:100%;\"><tbody><tr><td style=\"direction:ltr;font-size:0px;padding:20px 0;text-align:center;\"><div class=\"mj-column-px-550 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"vertical-align:top;\" width=\"100%\"><tbody><tr><td style=\"font-size:0px;word-break:break-word;\"><div style=\"height:20px;line-height:20px;\">&#8202;</div></td></tr><tr><td align=\"left\" style=\"font-size:0px;padding:10px 25px;word-break:break-word;\"><div style=\"font-family:Ubuntu, Helvetica, Arial, sans-serif;font-size:26px;font-weight:700;line-height:1.2;text-align:left;color:#222222;\"><p style=\"margin:0;\">Something new is on the way, {contactfield=firstname}</p></div></td></tr><tr><td align=\"left\" style=\"font-size:0px;padding:10px 25px;word-break:break-word;\"><div style=\"font-family:Ubuntu, Helvetica, Arial, sans-serif;font-size:15px;line-height:1.6;text-align:left;color:#555555;\"><p style=\"margin:0;\">We've been working on something we think you'll love, and it's almost ready.</p></div></td></tr><tr><td align=\"left\" style=\"font-size:0px;padding:10px 25px;word-break:break-word;\"><div style=\"font-family:Ubuntu, Helvetica, Arial, sans-serif;font-size:15px;line-height:1.6;text-align:left;color:#555555;\"><p style=\"margin:0;\">Keep an eye on your inbox &mdash; we're revealing it in a few days. Here's a small hint to get you curious.</p></div></td></tr><tr><td align=\"left\" style=\"font-size:0px;padding:15px 25px;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:separate;line-height:100%;\"><tr><td align=\"center\" bgcolor=\"#4f46e5\" role=\"presentation\" style=\"border-radius:4px;cursor:auto;background:#4f46e5;\" valign=\"middle\"><a href=\"https://example.com/launch/teaser\" target=\"_blank\" style=\"display:inline-block;background:#4f46e5;color:#ffffff;font-family:Ubuntu, Helvetica, Arial, sans-serif;font-size:15px;font-weight:700;line-height:120%;margin:0;text-decoration:none;text-transform:none;padding:14px 30px;border-radius:4px;\">See the teaser</a></td></tr></table></td></tr><tr><td style=\"font-size:0px;word-break:break-word;\"><div style=\"height:20px;line-height:20px;\">&#8202;</div></td></tr><tr><td align=\"left\" style=\"font-size:0px;padding:10px 25px;word-break:break-word;\"><div style=\"font-family:Ubuntu, Helvetica, Arial, sans-serif;font-size:11px;line-height:1.4;text-align:left;color:#9b9b9b;\"><p style=\"margin:0;\">{unsubscribe_text} | {webview_text}</p></div></td></tr><tr><td style=\"font-size:0px;word-break:break-word;\"><div style=\"height:20px;line-height:20px;\">&#8202;</div></td></tr></tbody></table></div></td></tr></tbody></table></div></div></body></html>",
+                "email_type": "marketing",
+                "publish_up": null,
+                "publish_down": null,
+                "revision": 1,
+                "lang": "en",
+                "variant_settings": [],
+                "variant_start_date": null,
+                "dynamic_content": [
+                    {
+                        "tokenName": "Dynamic Content 1",
+                        "content": "Default Dynamic Content",
+                        "filters": [
+                            {
+                                "content": null,
+                                "filters": []
+                            }
+                        ]
+                    }
+                ],
+                "headers": [],
+                "public_preview": false,
+                "uuid": "b1b1b1b1-1111-4111-8111-111111111111"
+            },
+            {
+                "id": 2,
+                "translation_parent_id": null,
+                "variant_parent_id": null,
+                "unsubscribeform_id": null,
+                "preference_center_id": null,
+                "is_published": true,
+                "name": "Launch Announcement",
+                "description": null,
+                "subject": "It's live: meet our newest feature",
+                "preheader_text": "The wait is over",
+                "from_name": null,
+                "use_owner_as_mailer": false,
+                "template": "blank",
+                "content": [],
+                "utm_tags": {
+                    "utmSource": "mautic",
+                    "utmMedium": "email",
+                    "utmCampaign": "product-launch",
+                    "utmContent": null
+                },
+                "plain_text": "Our newest feature is live. Explore what's new and try it today.",
+                "custom_html": "<!doctype html>\n<html lang=\"en\" dir=\"auto\" xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\">\n<head><title></title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style type=\"text/css\">#outlook a{padding:0;}body{margin:0;padding:0;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;}table,td{border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;}img{border:0;height:auto;line-height:100%;outline:none;text-decoration:none;-ms-interpolation-mode:bicubic;}p{display:block;margin:13px 0;}</style><!--[if mso]><noscript><xml><o:OfficeDocumentSettings><o:AllowPNG/><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml></noscript><![endif]--><link href=\"https://fonts.googleapis.com/css?family=Open+Sans:300,400,500,700\" rel=\"stylesheet\" type=\"text/css\"><link href=\"https://fonts.googleapis.com/css?family=Ubuntu:300,400,500,700\" rel=\"stylesheet\" type=\"text/css\"><style type=\"text/css\">@media only screen and (min-width:480px){.mj-column-px-550{width:550px!important;max-width:550px;}}</style></head>\n<body style=\"word-spacing:normal;\"><div style=\"background:#f2f4f6;\" lang=\"en\" dir=\"auto\"><div style=\"background:#ffffff;background-color:#ffffff;margin:0px auto;max-width:600px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:#ffffff;background-color:#ffffff;width:100%;\"><tbody><tr><td style=\"direction:ltr;font-size:0px;padding:20px 0;text-align:center;\"><div class=\"mj-column-px-550 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"vertical-align:top;\" width=\"100%\"><tbody><tr><td style=\"font-size:0px;word-break:break-word;\"><div style=\"height:20px;line-height:20px;\">&#8202;</div></td></tr><tr><td align=\"left\" style=\"font-size:0px;padding:10px 25px;word-break:break-word;\"><div style=\"font-family:Ubuntu, Helvetica, Arial, sans-serif;font-size:26px;font-weight:700;line-height:1.2;text-align:left;color:#222222;\"><p style=\"margin:0;\">It's live: meet our newest feature</p></div></td></tr><tr><td align=\"left\" style=\"font-size:0px;padding:10px 25px;word-break:break-word;\"><div style=\"font-family:Ubuntu, Helvetica, Arial, sans-serif;font-size:15px;line-height:1.6;text-align:left;color:#555555;\"><p style=\"margin:0;\">The wait is over. Our newest feature is here and it's designed to save you time from day one.</p></div></td></tr><tr><td align=\"left\" style=\"font-size:0px;padding:10px 25px;word-break:break-word;\"><div style=\"font-family:Ubuntu, Helvetica, Arial, sans-serif;font-size:15px;line-height:1.6;text-align:left;color:#555555;\"><p style=\"margin:0;\">Take a look at what's new and try it for yourself.</p></div></td></tr><tr><td align=\"left\" style=\"font-size:0px;padding:15px 25px;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:separate;line-height:100%;\"><tr><td align=\"center\" bgcolor=\"#0d9488\" role=\"presentation\" style=\"border-radius:4px;cursor:auto;background:#0d9488;\" valign=\"middle\"><a href=\"https://example.com/launch\" target=\"_blank\" style=\"display:inline-block;background:#0d9488;color:#ffffff;font-family:Ubuntu, Helvetica, Arial, sans-serif;font-size:15px;font-weight:700;line-height:120%;margin:0;text-decoration:none;text-transform:none;padding:14px 30px;border-radius:4px;\">Explore what's new</a></td></tr></table></td></tr><tr><td style=\"font-size:0px;word-break:break-word;\"><div style=\"height:20px;line-height:20px;\">&#8202;</div></td></tr><tr><td align=\"left\" style=\"font-size:0px;padding:10px 25px;word-break:break-word;\"><div style=\"font-family:Ubuntu, Helvetica, Arial, sans-serif;font-size:11px;line-height:1.4;text-align:left;color:#9b9b9b;\"><p style=\"margin:0;\">{unsubscribe_text} | {webview_text}</p></div></td></tr><tr><td style=\"font-size:0px;word-break:break-word;\"><div style=\"height:20px;line-height:20px;\">&#8202;</div></td></tr></tbody></table></div></td></tr></tbody></table></div></div></body></html>",
+                "email_type": "marketing",
+                "publish_up": null,
+                "publish_down": null,
+                "revision": 1,
+                "lang": "en",
+                "variant_settings": [],
+                "variant_start_date": null,
+                "dynamic_content": [
+                    {
+                        "tokenName": "Dynamic Content 1",
+                        "content": "Default Dynamic Content",
+                        "filters": [
+                            {
+                                "content": null,
+                                "filters": []
+                            }
+                        ]
+                    }
+                ],
+                "headers": [],
+                "public_preview": false,
+                "uuid": "b2b2b2b2-2222-4222-8222-222222222222"
+            },
+            {
+                "id": 3,
+                "translation_parent_id": null,
+                "variant_parent_id": null,
+                "unsubscribeform_id": null,
+                "preference_center_id": null,
+                "is_published": true,
+                "name": "Launch Last Chance",
+                "description": null,
+                "subject": "Last chance to see what's new",
+                "preheader_text": "In case you missed it",
+                "from_name": null,
+                "use_owner_as_mailer": false,
+                "template": "blank",
+                "content": [],
+                "utm_tags": {
+                    "utmSource": "mautic",
+                    "utmMedium": "email",
+                    "utmCampaign": "product-launch",
+                    "utmContent": null
+                },
+                "plain_text": "In case you missed it, we launched something new. Take a quick look.",
+                "custom_html": "<!doctype html>\n<html lang=\"en\" dir=\"auto\" xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\">\n<head><title></title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><style type=\"text/css\">#outlook a{padding:0;}body{margin:0;padding:0;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;}table,td{border-collapse:collapse;mso-table-lspace:0pt;mso-table-rspace:0pt;}img{border:0;height:auto;line-height:100%;outline:none;text-decoration:none;-ms-interpolation-mode:bicubic;}p{display:block;margin:13px 0;}</style><!--[if mso]><noscript><xml><o:OfficeDocumentSettings><o:AllowPNG/><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml></noscript><![endif]--><link href=\"https://fonts.googleapis.com/css?family=Open+Sans:300,400,500,700\" rel=\"stylesheet\" type=\"text/css\"><link href=\"https://fonts.googleapis.com/css?family=Ubuntu:300,400,500,700\" rel=\"stylesheet\" type=\"text/css\"><style type=\"text/css\">@media only screen and (min-width:480px){.mj-column-px-550{width:550px!important;max-width:550px;}}</style></head>\n<body style=\"word-spacing:normal;\"><div style=\"background:#f2f4f6;\" lang=\"en\" dir=\"auto\"><div style=\"background:#ffffff;background-color:#ffffff;margin:0px auto;max-width:600px;\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:#ffffff;background-color:#ffffff;width:100%;\"><tbody><tr><td style=\"direction:ltr;font-size:0px;padding:20px 0;text-align:center;\"><div class=\"mj-column-px-550 mj-outlook-group-fix\" style=\"font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"vertical-align:top;\" width=\"100%\"><tbody><tr><td style=\"font-size:0px;word-break:break-word;\"><div style=\"height:20px;line-height:20px;\">&#8202;</div></td></tr><tr><td align=\"left\" style=\"font-size:0px;padding:10px 25px;word-break:break-word;\"><div style=\"font-family:Ubuntu, Helvetica, Arial, sans-serif;font-size:26px;font-weight:700;line-height:1.2;text-align:left;color:#222222;\"><p style=\"margin:0;\">Last chance to see what's new</p></div></td></tr><tr><td align=\"left\" style=\"font-size:0px;padding:10px 25px;word-break:break-word;\"><div style=\"font-family:Ubuntu, Helvetica, Arial, sans-serif;font-size:15px;line-height:1.6;text-align:left;color:#555555;\"><p style=\"margin:0;\">In case you missed it, we launched something new this week and the early response has been great.</p></div></td></tr><tr><td align=\"left\" style=\"font-size:0px;padding:10px 25px;word-break:break-word;\"><div style=\"font-family:Ubuntu, Helvetica, Arial, sans-serif;font-size:15px;line-height:1.6;text-align:left;color:#555555;\"><p style=\"margin:0;\">Don't miss out &mdash; take a quick look before the spotlight moves on.</p></div></td></tr><tr><td align=\"left\" style=\"font-size:0px;padding:15px 25px;word-break:break-word;\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"border-collapse:separate;line-height:100%;\"><tr><td align=\"center\" bgcolor=\"#be123c\" role=\"presentation\" style=\"border-radius:4px;cursor:auto;background:#be123c;\" valign=\"middle\"><a href=\"https://example.com/launch\" target=\"_blank\" style=\"display:inline-block;background:#be123c;color:#ffffff;font-family:Ubuntu, Helvetica, Arial, sans-serif;font-size:15px;font-weight:700;line-height:120%;margin:0;text-decoration:none;text-transform:none;padding:14px 30px;border-radius:4px;\">Check it out</a></td></tr></table></td></tr><tr><td style=\"font-size:0px;word-break:break-word;\"><div style=\"height:20px;line-height:20px;\">&#8202;</div></td></tr><tr><td align=\"left\" style=\"font-size:0px;padding:10px 25px;word-break:break-word;\"><div style=\"font-family:Ubuntu, Helvetica, Arial, sans-serif;font-size:11px;line-height:1.4;text-align:left;color:#9b9b9b;\"><p style=\"margin:0;\">{unsubscribe_text} | {webview_text}</p></div></td></tr><tr><td style=\"font-size:0px;word-break:break-word;\"><div style=\"height:20px;line-height:20px;\">&#8202;</div></td></tr></tbody></table></div></td></tr></tbody></table></div></div></body></html>",
+                "email_type": "marketing",
+                "publish_up": null,
+                "publish_down": null,
+                "revision": 1,
+                "lang": "en",
+                "variant_settings": [],
+                "variant_start_date": null,
+                "dynamic_content": [
+                    {
+                        "tokenName": "Dynamic Content 1",
+                        "content": "Default Dynamic Content",
+                        "filters": [
+                            {
+                                "content": null,
+                                "filters": []
+                            }
+                        ]
+                    }
+                ],
+                "headers": [],
+                "public_preview": false,
+                "uuid": "b3b3b3b3-3333-4333-8333-333333333333"
+            }
+        ],
+        "page": [],
+        "asset": [],
+        "lists": [
+            {
+                "id": 1,
+                "name": "Engaged Subscribers",
+                "is_published": true,
+                "description": "Contacts with a lead score of 20 or more",
+                "alias": "engaged-subscribers",
+                "public_name": "Engaged Subscribers",
+                "filters": [
+                    {
+                        "glue": "and",
+                        "object": "lead",
+                        "field": "points",
+                        "type": "number",
+                        "operator": "gte",
+                        "filter": 20,
+                        "display": null
+                    }
+                ],
+                "is_global": true,
+                "is_preference_center": false,
+                "uuid": "6d6d6d6d-aaaa-4bbb-8ccc-000000000001"
+            },
+            {
+                "id": 2,
+                "name": "Launch Interested",
+                "is_published": true,
+                "description": "Contacts who clicked through on the launch announcement",
+                "alias": "launch-interested",
+                "public_name": "Launch Interested",
+                "filters": [],
+                "is_global": true,
+                "is_preference_center": false,
+                "uuid": "6e6e6e6e-aaaa-4bbb-8ccc-000000000002"
+            }
+        ],
+        "forms": [],
+        "form_field": [],
+        "lead_field": [],
+        "form_action": [],
+        "dependencies": [
+            {
+                "campaign_event": [
+                    {
+                        "campaign": 1,
+                        "campaign_event": 1,
+                        "email": 1
+                    },
+                    {
+                        "campaign": 1,
+                        "campaign_event": 2,
+                        "email": 2
+                    },
+                    {
+                        "campaign": 1,
+                        "campaign_event": 3,
+                        "email": 2
+                    },
+                    {
+                        "campaign": 1,
+                        "campaign_event": 4
+                    },
+                    {
+                        "campaign": 1,
+                        "campaign_event": 5
+                    },
+                    {
+                        "campaign": 1,
+                        "campaign_event": 6,
+                        "lists": 2
+                    },
+                    {
+                        "campaign": 1,
+                        "campaign_event": 7,
+                        "email": 3
+                    }
+                ],
+                "lists": [
+                    {
+                        "campaign": 1,
+                        "lists": 1
+                    },
+                    {
+                        "campaign": 1,
+                        "lists": 2
+                    }
+                ],
+                "forms": [],
+                "form_action": []
+            }
+        ]
+    }
+]
